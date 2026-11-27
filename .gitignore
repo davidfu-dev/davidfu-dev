@@ -1,0 +1,6 @@
+# Internal planning & manual checklists must NEVER be pushed to the public Profile repo
+.ai/
+AGENTS.md
+CLEANUP_CHECKLIST.md
+.DS_Store
+Thumbs.db
