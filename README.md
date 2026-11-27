@@ -14,7 +14,7 @@ I build deterministic document and LLM pipelines, and I rescue brittle AI protot
 - Retry and cost telemetry, plus webhook automation around every pipeline stage
 
 **Prototype Hardening & Production Deployment**
-- Taking half-finished AI/web apps across the finish line
+- Completing and deploying unfinished AI and web apps
 - Multi-stage Docker slimming, Nginx SSE-safe reverse proxies, automated Let's Encrypt HTTPS
 - Auth and Stripe webhook idempotency, Linux VPS setup and hand-off
 
@@ -48,7 +48,7 @@ I build deterministic document and LLM pipelines, and I rescue brittle AI protot
 
 **How we work together**
 1. **Written Spec & Acceptance Command** — we agree on scope and a single command that proves it works
-2. **Scoped Implementation & Automated Tests** — code lands with tests, no surprises
+2. **Scoped Implementation & Automated Tests** — code lands with tests and review notes
 3. **Dockerized Hand-off & Runbook** — you get a reproducible stack and a written runbook
 
 **Contact**: [fu10086cong@gmail.com](mailto:fu10086cong@gmail.com) · 100% Async Written Communication (English) · UTC+8 · < 12h Response
