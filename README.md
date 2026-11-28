@@ -30,7 +30,7 @@ I build deterministic document and LLM pipelines, and I rescue brittle AI protot
 - Zero-trust BYOK plus an Nginx SSE-safe Docker Compose stack, backed by 230 automated contract and unit tests
 
 <!-- M3_SLOT -->
-### [Doc2Webhook — AI Invoice & Contract to JSON/Webhook Pipeline](https://github.com/davidfu-dev/doc2webhook)
+### [Doc2Webhook — AI Invoice & Contract to JSON/Webhook Pipeline](https://github.com/davidfu-dev/production-ai-saas-demos/tree/main/doc2webhook)
 
 - Extracts invoices and service contracts (PDF, image, or public URL) into strict Pydantic v2 schemas
 - Validation-feedback retry loop (up to 2 repairs) with per-attempt latency and token cost telemetry
@@ -38,7 +38,7 @@ I build deterministic document and LLM pipelines, and I rescue brittle AI protot
 - SSRF-checked URL fetch and webhook dispatch, RFC 4180 CSV export, zero-key sample replay, BYOK held in request memory only; 54 automated tests
 
 <!-- M4_SLOT -->
-### [SaaS Starter Kit — Auth, Tenant Isolation & Idempotent Stripe Webhooks](https://github.com/davidfu-dev/saas-starter-kit)
+### [SaaS Starter Kit — Auth, Tenant Isolation & Idempotent Stripe Webhooks](https://github.com/davidfu-dev/production-ai-saas-demos/tree/main/saas-starter-kit)
 
 - Express + TypeScript API with `scrypt` passwords, HMAC-signed `HttpOnly` sessions, and GitHub OAuth with `state` verification
 - Owner-scoped project API (cross-tenant access returns `404`) with a Free-plan quota enforced server-side
